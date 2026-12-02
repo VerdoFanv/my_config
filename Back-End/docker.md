@@ -17,6 +17,7 @@ docker compose up --build -d
 docker compose up --force-recreate -d
 docker compose up -d
 docker compose restart
+docker compose pull && docker compose build --pull && docker compose up -d
 
 docker compose down
 docker compose down -v
